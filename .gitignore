@@ -1,0 +1,13 @@
+# Visual Studio 的中间产物与用户状态，别进仓库
+.vs/
+Debug/
+Release/
+x64/
+ipch/
+*.suo
+*.user
+*.VC.db
+*.ipch
+*.pdb
+*.ilk
+*.obj
